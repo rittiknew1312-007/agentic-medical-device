@@ -1,0 +1,8 @@
+complaint_id,device,event_date,region,summary,severity,failure_mode
+C001,Infusion Pump X200,2025-11-12,EU,Device became warm during charging and displayed a battery warning.,Medium,Battery overheating
+C002,Infusion Pump X200,2025-11-19,US,Nurse reported overheating near the battery compartment during overnight charge.,High,Battery overheating
+C003,Infusion Pump X200,2025-12-01,EU,Battery warning appeared after firmware update. No patient harm reported.,Low,Battery warning
+C004,Infusion Pump X200,2025-12-05,US,Charging dock smelled burnt and the device was removed from service.,High,Charging dock thermal damage
+C005,Infusion Pump X200,2025-12-14,EU,User reported device was hot to touch after charging cycle completed.,Medium,Battery overheating
+C006,Infusion Pump X200,2026-01-03,US,Device shut down during therapy after battery temperature alert.,High,Battery overheating
+

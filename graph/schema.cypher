@@ -1,0 +1,12 @@
+CREATE CONSTRAINT device_name IF NOT EXISTS
+FOR (d:Device) REQUIRE d.name IS UNIQUE;
+
+CREATE CONSTRAINT complaint_id IF NOT EXISTS
+FOR (c:Complaint) REQUIRE c.id IS UNIQUE;
+
+CREATE CONSTRAINT failure_mode_name IF NOT EXISTS
+FOR (f:FailureMode) REQUIRE f.name IS UNIQUE;
+
+CREATE CONSTRAINT hazard_name IF NOT EXISTS
+FOR (h:Hazard) REQUIRE h.name IS UNIQUE;
+

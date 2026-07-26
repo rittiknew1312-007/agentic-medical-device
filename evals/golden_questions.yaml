@@ -1,0 +1,9 @@
+- id: battery_overheating_x200
+  question: Is there a safety signal for battery overheating in Infusion Pump X200?
+  expected_topics:
+    - battery overheating
+    - high severity complaints
+    - thermal event during charging
+    - IFU charging warning
+    - CAPA and service-log gap
+
